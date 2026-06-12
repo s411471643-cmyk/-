@@ -1,0 +1,6 @@
+{
+  "name": "棒球紀錄",
+  "description": "這是一個專業直覺的棒球紀錄與記分應用程式，可記球賽比分、局數明細、投打表現及球隊累積數據。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
